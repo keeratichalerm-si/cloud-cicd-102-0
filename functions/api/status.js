@@ -1,0 +1,8 @@
+// Pages Functions: functions/api/status.js becomes the URL /api/status
+export async function onRequest(context) {
+  return Response.json({
+    status: "ok",
+    version: "1.0.0",
+    time: new Date().toISOString(),
+  });
+}
