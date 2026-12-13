@@ -1,6 +1,6 @@
 {
   "name": "cloud-cicd-102-0",
-  "previews": {}
+  "previews": {},
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
